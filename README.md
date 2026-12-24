@@ -13,7 +13,9 @@
   <a href="https://github.com/ashutosh1869">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <img src="https://github.com/ashutosh1869" />
+  <a href="https://github.com/ashutosh1869">
+    <img src="https://img.shields.io/badge/ASHUTOSH1869-303030?style=for-the-badge" />
+  </a>
   <a href="https://github.com/ashutosh1869?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE-555555?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -96,5 +98,5 @@
 </p>
 
 <p align="center">
-  <i>Building, learning, and improving one project at a time.</i>
+  <i>Building, learning, and engineering.</i>
 </p>
