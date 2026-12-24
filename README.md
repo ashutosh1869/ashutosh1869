@@ -1,6 +1,4 @@
 
-<!-- ================= HEADER ================= -->
-
 <h1 align="center">Hi, I'm Ashutosh Panigrahi</h1>
 
 <h3 align="center">
@@ -8,133 +6,89 @@
 </h3>
 
 <p align="center">
-  Building software products and exploring how AI can solve
-  real-world problems.
+  Building software products and exploring how AI can solve real-world problems.
 </p>
 
 <p align="center">
   <a href="https://github.com/ashutosh1869">
-    <img src="https://komarev.com/ghpvc/?username=ashutosh1869&style=flat-square&color=blueviolet" alt="Profile views" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/ASHUTOSH1869-303030?style=for-the-badge" />
+  <a href="https://github.com/ashutosh1869?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-555555?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/MY_PROJECTS-7B3FE4?style=for-the-badge" />
   </a>
 </p>
 
 ---
-
-<!-- ================= ABOUT ================= -->
 
 ## About Me
 
 - Software developer interested in engineering and AI product development.
 - Started with full-stack development using the MERN stack.
-- Currently exploring Python, Generative AI, LLMs, and RAG.
+- Currently expanding my skills into Python, Generative AI, LLMs, and RAG.
 - Interested in building practical AI-powered applications.
-- Continuously improving my software engineering and problem-solving skills.
+- Focused on strengthening software engineering and problem-solving skills.
 
 ---
-
-<!-- ================= TECH STACK ================= -->
 
 ## Tech Stack
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,cpp,html,css" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,redux,tailwind" />
-</p>
-
-### Backend Development & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,appwrite" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-<p>
-  <strong>Exploring:</strong> Generative AI · LLMs · RAG · AI Agents
-</p>
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,python,cpp,react,redux,tailwind,nodejs,express,mongodb,mysql,appwrite,git,github,vscode,postman&perline=15" />
 </p>
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 ## Featured Projects
 
-| Project | Description | Tech Stack |
+| Project | Description | Link |
 |---|---|---|
-| [Imageter](https://github.com/ashutosh1869/Imageter) | AI-powered image application | MERN |
-| [Blog App](https://github.com/ashutosh1869/blog-app) | Full-stack blogging application | React, Appwrite |
-| AI Project 01 | Upcoming AI-powered application | Python, GenAI |
-| AI Project 02 | Upcoming AI-powered application | Python, GenAI |
+| Imageter | AI-powered image application | [View Project](https://github.com/ashutosh1869/Imageter) |
+| Blog App | Full-stack blogging application | [View Project](https://github.com/ashutosh1869/blog-app) |
+| RawLeaves | Photography website | [View Project](https://github.com/ashutosh1869/RawLeaves) |
 
 ---
 
-<!-- ================= LEARNING ================= -->
+## Currently Levelling Up
 
-## Currently Exploring
-
-- Applied AI and Generative AI
-- Large Language Models (LLMs)
+- Python and Applied AI Engineering
+- Generative AI and Large Language Models
 - Retrieval-Augmented Generation (RAG)
-- Python and backend engineering
+- AI-powered application development
+- Backend engineering and system design
 - Data Structures and Algorithms
 
 ---
-
-<!-- ================= GITHUB ACTIVITY ================= -->
 
 ## GitHub Activity
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ashutosh1869&show_icons=true&theme=github_dark&hide_border=true"
-    height="165"
-    alt="GitHub statistics"
+    src="https://github-readme-stats.vercel.app/api?username=ashutosh1869&show_icons=false&hide=stars&theme=github_dark&hide_border=true"
+    height="150"
+    alt="GitHub contribution statistics"
   />
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=ashutosh1869&theme=github-dark-blue&hide_border=true"
-    height="165"
+    height="150"
     alt="GitHub contribution streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashutosh1869&layout=compact&theme=github_dark&hide_border=true"
-    height="165"
-    alt="Most used languages"
   />
 </p>
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
 ## Let's Connect
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/ashutosh1869">
-    <img src="https://skillicons.dev/icons?i=github" width="40" />
+    <img src="https://skillicons.dev/icons?i=github" width="35" />
   </a>
-  <!-- Add your LinkedIn and email links here -->
+  <!-- Add LinkedIn and email links here -->
 </p>
 
 <p align="center">
-  <i>Building, learning, and improving product engineering </i>
+  <i>Building, learning, and improving one project at a time.</i>
 </p>
