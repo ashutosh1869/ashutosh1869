@@ -13,7 +13,7 @@
   <a href="https://github.com/ashutosh1869">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/ASHUTOSH1869-303030?style=for-the-badge" read-only />
+  <img src="https://github.com/ashutosh1869" />
   <a href="https://github.com/ashutosh1869?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE-555555?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -54,7 +54,7 @@
 
 ## Currently Levelling Up
 
-- Python and Applied AI Engineering
+- Applied AI Engineering
 - Generative AI and Large Language Models
 - Retrieval-Augmented Generation (RAG)
 - AI-powered application development
