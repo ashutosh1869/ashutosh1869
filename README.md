@@ -86,7 +86,7 @@
   <a href="https://github.com/ashutosh1869">
     <img src="https://skillicons.dev/icons?i=github" width="35" />
   </a>
-  <a href="[https://github.com/ashutosh1869](https://www.linkedin.com/in/ashutosh-panigrahi-7701a01b2/)">
+  <a href="https://github.com/ashutosh1869](https://www.linkedin.com/in/ashutosh-panigrahi-7701a01b2/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="35" />
   </a>
   <a href="mailto:ashutoshprem04@gmail.com">
