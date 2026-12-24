@@ -13,7 +13,7 @@
   <a href="https://github.com/ashutosh1869">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/ASHUTOSH1869-303030?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ASHUTOSH1869-303030?style=for-the-badge" read-only />
   <a href="https://github.com/ashutosh1869?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE-555555?style=for-the-badge&logo=github&logoColor=white" />
   </a>
