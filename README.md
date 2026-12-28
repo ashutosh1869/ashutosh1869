@@ -63,6 +63,8 @@
 
 ## GitHub Activity
 
+## GitHub Activity
+
 <p align="center">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=ashutosh1869&theme=github-dark&hide_border=true"
@@ -72,11 +74,6 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ashutosh1869&show_icons=false&hide=stars&theme=github_dark&hide_border=true"
-    height="150"
-    alt="GitHub contribution statistics"
-  />
   <img
     src="https://streak-stats.demolab.com/?user=ashutosh1869&theme=github-dark-blue&hide_border=true"
     height="150"
