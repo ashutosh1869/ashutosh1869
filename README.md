@@ -61,7 +61,6 @@
 
 ---
 
-## GitHub Activity
 
 ## GitHub Activity
 
